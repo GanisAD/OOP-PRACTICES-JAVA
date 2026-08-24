@@ -1,15 +1,5 @@
 public static void main(String[] args) {
-                
-    Lingkaran c1 = new Lingkaran();
-    System.out.println(c1);
-    
-    Lingkaran c2 = new Lingkaran();
-    c2.radius = 10.0;
-    System.out.println(c2);
-
-    Lingkaran c3 = new Lingkaran(5.0);
-    System.out.println(c3);        
-    
+ 
     Lingkaran lA = new Lingkaran(0, 0, 5);
     
     
