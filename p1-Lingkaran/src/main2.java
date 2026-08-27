@@ -2,11 +2,11 @@ class main2
 {
     public static void main(String[] args) {
     
-        Lingkaran lA = new Lingkaran(0, 0, 5);
+        Lingkaran2D lA = new Lingkaran2D(0, 0, 5);
         
-        Lingkaran lB = new Lingkaran(10, 0, 5);
+        Lingkaran2D lB = new Lingkaran2D(10, 0, 5);
         
-        Lingkaran lC = new Lingkaran(3, 0, 10);
+        Lingkaran2D lC = new Lingkaran2D(3, 0, 10);
 
         System.out.printf("Lingkaran A: Pusat (%.1f, %.1f), r = %.1f%n", lA.x, lA.y, lA.radius);
         System.out.printf("Lingkaran B: Pusat (%.1f, %.1f), r = %.1f%n", lB.x, lB.y, lB.radius);
@@ -26,7 +26,7 @@ class main2
 
         
         System.out.println("--- Menggunakan Method Static: Lingkaran.isBersinggungan(lA, lC) ---");
-        boolean hasilStatic = Lingkaran.isBersinggungan(lA, lC);
+        boolean hasilStatic = Lingkaran2D.isBersinggungan(lA, lC);
         System.out.println("Apakah lA & lC bersinggungan/beririsan? " + hasilStatic);
         System.out.println("Kondisi Relasi lA & lC : " + lA.cekKondisiRelasi(lC));
     }    
