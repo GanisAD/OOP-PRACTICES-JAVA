@@ -4,7 +4,7 @@ import java.awt.Color;
 
 import simulasi.model.BoundaryArea;
 import simulasi.model.Lingkaran;
-import simulasi.model.PhysicsObject;
+import simulasi.model.Blueprint.PhysicsObject;
 
 public class CircleFactory extends PhysicsObjectFactory {
 

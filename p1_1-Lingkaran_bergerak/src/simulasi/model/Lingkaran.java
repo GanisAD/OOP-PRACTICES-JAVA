@@ -3,6 +3,8 @@ import java.awt.Color;
 import java.awt.Font;
 import java.awt.Graphics2D;
 
+import simulasi.model.Blueprint.PhysicsObject;
+
 public class Lingkaran extends PhysicsObject {
     private double radius;
     private Color fillColor;
@@ -24,7 +26,7 @@ public class Lingkaran extends PhysicsObject {
 
     public void setX(double x) { this.x = x; }
     public void setY(double y) { this.y = y; }
-    
+
     @Override
     public void checkBoundary(double minX, double minY, double maxX, double maxY) {
         // Pantul kiri dan kanan

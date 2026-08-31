@@ -1,4 +1,4 @@
-package simulasi.model;
+package simulasi.model.Interfaces;
 public interface Movable {
     void move();
     double getDx();

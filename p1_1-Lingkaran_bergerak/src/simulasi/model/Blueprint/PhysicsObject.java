@@ -1,4 +1,9 @@
-package simulasi.model;
+package simulasi.model.Blueprint;
+
+import simulasi.model.Interfaces.Collidable;
+import simulasi.model.Interfaces.Drawable;
+import simulasi.model.Interfaces.Movable;
+
 public abstract class PhysicsObject implements Movable, Collidable, Drawable {
     protected String name;
     protected double x;

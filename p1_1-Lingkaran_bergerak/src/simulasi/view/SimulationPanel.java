@@ -3,7 +3,7 @@ import javax.swing.JPanel;
 import javax.swing.Timer;
 
 import simulasi.engine.PhysicsEngine;
-import simulasi.model.PhysicsObject;
+import simulasi.model.Blueprint.PhysicsObject;
 
 import java.awt.Graphics;
 import java.awt.Graphics2D;

@@ -1,4 +1,7 @@
 package simulasi.model;
+
+import simulasi.model.Blueprint.PhysicsObject;
+
 public class BoundaryArea {
     private final double minX;
     private final double minY;

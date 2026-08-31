@@ -4,7 +4,7 @@ import java.util.List;
 
 import simulasi.model.BoundaryArea;
 import simulasi.model.Lingkaran;
-import simulasi.model.PhysicsObject;
+import simulasi.model.Blueprint.PhysicsObject;
 
 public class PhysicsEngine {
     private final List<PhysicsObject> objects;

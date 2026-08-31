@@ -5,7 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import simulasi.model.BoundaryArea;
-import simulasi.model.PhysicsObject;
+import simulasi.model.Blueprint.PhysicsObject;
 
 public abstract class PhysicsObjectFactory {
 

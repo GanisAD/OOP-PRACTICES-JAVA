@@ -1,4 +1,4 @@
-package simulasi.model;
+package simulasi.model.Interfaces;
 import java.awt.Graphics2D;
 
 public interface Drawable {
