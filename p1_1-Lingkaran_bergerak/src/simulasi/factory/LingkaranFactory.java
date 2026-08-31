@@ -6,7 +6,7 @@ import simulasi.model.BoundaryArea;
 import simulasi.model.Lingkaran;
 import simulasi.model.Blueprint.PhysicsObject;
 
-public class CircleFactory extends PhysicsObjectFactory {
+public class LingkaranFactory extends PhysicsObjectFactory {
 
     @Override
     protected String getPrefixName() { // Alias atau singkatan nama object
